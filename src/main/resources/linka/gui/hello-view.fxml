@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.ColumnConstraints?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.RowConstraints?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<VBox alignment="CENTER" prefHeight="241.0" prefWidth="467.0" spacing="20.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="linka.gui.HelloController">
+    <padding>
+        <Insets bottom="20.0" left="20.0" right="20.0" top="20.0" />
+    </padding>
+   <children>
+      <Label text="Linka na výrobu Droních Kitů">
+         <font>
+            <Font name="System Bold" size="18.0" />
+         </font>
+      </Label>
+      <GridPane VBox.vgrow="ALWAYS">
+        <columnConstraints>
+          <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+          <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+            <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+        </columnConstraints>
+        <rowConstraints>
+          <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+          <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+            <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+        </rowConstraints>
+         <children>
+            <Label fx:id="materialyLabel" text="[Obsah Skladu: Materiály]" GridPane.vgrow="ALWAYS" />
+            <Label fx:id="komponentyLabel" text="[Obsah Skladu: Komponenty]" GridPane.columnIndex="2" GridPane.vgrow="ALWAYS" />
+            <Button mnemonicParsing="false" onAction="#onStartButtonClicked" prefHeight="26.0" prefWidth="141.0" text="Start" GridPane.rowIndex="2" />
+            <Button mnemonicParsing="false" onAction="#onStopButtonClicked" prefHeight="26.0" prefWidth="139.0" text="Stop" GridPane.columnIndex="1" GridPane.rowIndex="2" />
+            <Button fx:id="pauseButton" mnemonicParsing="false" onAction="#onPauseButtonClicked" prefHeight="26.0" prefWidth="141.0" text="Pause" GridPane.columnIndex="2" GridPane.rowIndex="2" />
+            <Label fx:id="droniLabel" text="Počet Vyrobených Dronů: " textAlignment="CENTER" GridPane.columnSpan="3" GridPane.hgrow="ALWAYS" GridPane.rowIndex="1">
+               <font>
+                  <Font name="System Bold" size="24.0" />
+               </font>
+            </Label>
+         </children>
+      </GridPane>
+   </children>
+</VBox>
